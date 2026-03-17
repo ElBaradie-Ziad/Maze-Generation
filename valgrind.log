@@ -1,0 +1,95 @@
+<<<<<<< HEAD
+==278== Memcheck, a memory error detector
+==278== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==278== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==278== Command: ./maze 10 10
+==278== 
+Starting position initialized: (5, 4)
+=======
+==1103082== Memcheck, a memory error detector
+==1103082== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==1103082== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==1103082== Command: ./maze 10 10
+==1103082== 
+Starting position initialized: (8, 0)
+>>>>>>> e7b9841 (comp)
+Maze (10x10) - Exit at bottom-right corner:
+Legend: ' ' = passage, '#' = wall, [91m'E'[0m = exit, [92m'S'[0m = start
+
++--+--+--+--+--+--+--+--+--+--+
+|     |  |              | [92mS[0m   |
++--+  +  +  +  +--+  +  +  +--+
+|           |  |     |        |
++  +--+--+  +--+--+--+  +--+  +
+|     |     |  |  |     |     |
++--+  +  +  +  +  +  +--+  +  +
+|     |  |  |           |  |  |
++--+--+--+--+  +--+--+--+  +--+
+<<<<<<< HEAD
+|        |  |    [92mS[0m      |     |
+=======
+|        |  |           |     |
+>>>>>>> e7b9841 (comp)
++--+--+  +  +  +--+--+--+  +--+
+|  |     |  |  |        |     |
++  +  +  +  +  +  +--+--+  +--+
+|     |        |     |  |     |
++--+  +--+  +  +  +  +  +  +--+
+|        |  |     |     |     |
++--+--+--+--+--+--+--+  +--+--+
+|           |     |           |
++  +  +  +  +  +  +  +--+  +--+
+|  |  |  |     |        |    [91mE[0m|
++--+--+--+--+--+--+--+--+--+--+
+Maze (10x10) with solution path:
+Legend: ' ' = passage, '#' = wall, [91m'E'[0m = exit, [92m'S'[0m = start, [94m'*'[0m = path
+
++--+--+--+--+--+--+--+--+--+--+
+|     |  |              | [92mS[0m   |
++--+  +  +  +  +--+  +  +  +--+
+|           |  |     | [94m*[0m  [94m*[0m   |
++  +--+--+  +--+--+--+  +--+  +
+|     |     |  |  | [94m*[0m  [94m*[0m|     |
++--+  +  +  +  +  +  +--+  +  +
+|     |  |  | [94m*[0m  [94m*[0m  [94m*[0m   |  |  |
++--+--+--+--+  +--+--+--+  +--+
+<<<<<<< HEAD
+|        |  | [94m*[0m  [92mS[0m      |     |
+=======
+|        |  | [94m*[0m         |     |
+>>>>>>> e7b9841 (comp)
++--+--+  +  +  +--+--+--+  +--+
+|  |     |  | [94m*[0m|        |     |
++  +  +  +  +  +  +--+--+  +--+
+|     |       [94m*[0m| [94m*[0m  [94m*[0m|  |     |
++--+  +--+  +  +  +  +  +  +--+
+|        |  | [94m*[0m  [94m*[0m| [94m*[0m  [94m*[0m|     |
++--+--+--+--+--+--+--+  +--+--+
+|           |     |    [94m*[0m  [94m*[0m   |
++  +  +  +  +  +  +  +--+  +--+
+|  |  |  |     |        | [94m*[0m  [91mE[0m|
++--+--+--+--+--+--+--+--+--+--+
+
+<<<<<<< HEAD
+[94mSolution path length: 14 steps[0m
+==278== 
+==278== HEAP SUMMARY:
+==278==     in use at exit: 0 bytes in 0 blocks
+==278==   total heap usage: 28 allocs, 28 frees, 8,024 bytes allocated
+==278== 
+==278== All heap blocks were freed -- no leaks are possible
+==278== 
+==278== For lists of detected and suppressed errors, rerun with: -s
+==278== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+=======
+[94mSolution path length: 21 steps[0m
+==1103082== 
+==1103082== HEAP SUMMARY:
+==1103082==     in use at exit: 0 bytes in 0 blocks
+==1103082==   total heap usage: 35 allocs, 35 frees, 12,232 bytes allocated
+==1103082== 
+==1103082== All heap blocks were freed -- no leaks are possible
+==1103082== 
+==1103082== For lists of detected and suppressed errors, rerun with: -s
+==1103082== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+>>>>>>> e7b9841 (comp)
